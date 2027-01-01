@@ -30,3 +30,7 @@ Kin:
 - **geshtug** (wisdom) — oracle reads the signs; geshtug holds the deep understanding the reading rests on.
 - **me** (truth/justice) — oracle is bound to calibration; me is the measure it answers to. To forecast honestly is to serve truth.
 - **inim** (the word) — both are organs of speech; oracle gives voice to what is coming.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
